@@ -1,1 +1,4 @@
 Emmagee is a practical, handy performance test tool for specified Android App, which can monitor CPU, memory and network traffic.
+
+* [Build apk by yourself](https://github.com/NetEase/Emmagee/wiki/How-to-build-emmage.apk%3F)
+* [FAQ]()
