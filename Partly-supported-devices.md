@@ -10,7 +10,7 @@
 </tr>
 <tr>
 <td>Current</td>  
-<td>Some Samgsung devices such as nexus and galaxy nexus</td>
+<td>Some Samgsung devices such as galaxy nexus</td>
 <td>these devices do not include the electric current values in battery drivers</td>
 </tr>
 </table>
