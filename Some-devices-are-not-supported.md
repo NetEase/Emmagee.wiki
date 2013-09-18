@@ -5,12 +5,12 @@
 <th>Known Issues</th>
 <tr>
 <td>CPU</td>  
-<td>Xiaomi-MI 1,MI 2</td>
+<td>Xiaomi MI 1,MI 2</td>
 <td>CPU usage occasionally is higher than 600% when using "top" command</td>
 </tr>
 <tr>
 <td>Current</td>  
-<td>Samgsung-Galaxy Nexus</td>
+<td>Samgsung Galaxy Nexus</td>
 <td>These devices do not include the electric current values in battery drivers</td>
 </tr>
 </table>
