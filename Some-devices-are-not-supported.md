@@ -1,3 +1,4 @@
+The following unsupported devices means some performance data will show "null" when monitoring
 <table>
 <tr>
 <th>Unsupported Performance Data</th>
