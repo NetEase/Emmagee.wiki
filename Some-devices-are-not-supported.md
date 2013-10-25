@@ -5,7 +5,7 @@ The following unsupported devices means some performance data will show "null" w
 <th>Devices</th>
 <th>Known Issues</th>
 <tr>
-<td>CPU，Current</td>  
+<td>CPU,Current</td>  
 <td>Xiaomi MI 1,MI 2</td>
 <td>CPU usage occasionally is higher than 600% when using "top" command</td>
 </tr>
