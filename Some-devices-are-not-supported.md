@@ -14,4 +14,9 @@ The following unsupported devices means some performance data will show "null" w
 <td>Samgsung Galaxy Nexus</td>
 <td>These devices do not include the electric current values in battery drivers</td>
 </tr>
+<tr>
+<td>Start time</td>  
+<td>Xiaomi MI 2, <br>acer v360</td>
+<td>These devices do not contain the ActivityManager's Displayed message from the logcat</td>
+</tr>
 </table>
