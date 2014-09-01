@@ -1,4 +1,5 @@
 Sometimes you may find the floating window does not show when you start an app in some specified android phones, that is because floating window is not allowed in these devices by default. 
+<br><br>
 Here we summarize solutions to some specified devices, you can do as the red border marked step by step, wish can help. 
 
 ## HUAWEI HONOR
