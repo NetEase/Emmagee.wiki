@@ -7,11 +7,11 @@ Here we summarize solutions to some specified devices, you can do as the red bor
 * Click "悬浮窗管理"
 * Make the checkbox of Emmagee checked and well done
 <br>
-<img src="https://github.com/andrewleo/pictures/blob/master/Emmagee/honor-1.png" width="200px" />
+<img src="https://github.com/andrewleo/pictures/blob/master/Emmagee/honor-1.png" width="180px" />
 &nbsp;
-<img src="https://github.com/andrewleo/pictures/blob/master/Emmagee/honor-2.png" width="200px" />
+<img src="https://github.com/andrewleo/pictures/blob/master/Emmagee/honor-2.png" width="180px" />
 &nbsp;
-<img src="https://github.com/andrewleo/pictures/blob/master/Emmagee/honor-3.png" width="200px" />
+<img src="https://github.com/andrewleo/pictures/blob/master/Emmagee/honor-3.png" width="180px" />
 
 ## XIAO MI
 * Long click on _Home_ button
