@@ -18,10 +18,10 @@ Here we summarize solutions to some specified devices, you can do as the red bor
 * Long click on Emmagee to enter App info page
 * Make the toggle button named "显示悬浮窗" checked and well done
 <br>
-<img src="https://github.com/andrewleo/pictures/blob/master/Emmagee/mi3-1.png" width="200px" />
+<img src="https://github.com/andrewleo/pictures/blob/master/Emmagee/mi3-1.png" width="180px" />
 &nbsp;
-<img src="https://github.com/andrewleo/pictures/blob/master/Emmagee/mi3-2.png" width="200px" />
+<img src="https://github.com/andrewleo/pictures/blob/master/Emmagee/mi3-2.png" width="180px" />
 &nbsp;
-<img src="https://github.com/andrewleo/pictures/blob/master/Emmagee/mi3-3.png" width="200px" />
+<img src="https://github.com/andrewleo/pictures/blob/master/Emmagee/mi3-3.png" width="180px" />
 &nbsp;
-<img src="https://github.com/andrewleo/pictures/blob/master/Emmagee/mi3-4.png" width="200px" />
+<img src="https://github.com/andrewleo/pictures/blob/master/Emmagee/mi3-4.png" width="180px" />
