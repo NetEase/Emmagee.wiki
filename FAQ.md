@@ -4,4 +4,4 @@
 1. Where can you find the test result report? 
 
   Click the stop button,and get the position in an alert
-1. Root toast will continously show when monitoring Heap in some phones
+1. Root toast will continously show when monitoring Heap in some phones, and we are trying to resolve this situation.
