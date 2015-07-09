@@ -9,6 +9,7 @@
 1. READ_LOGS permission is not granted to 3rd party applications from Jelly Bean.
 
   **Discussion in google code**: https://groups.google.com/forum/#!msg/android-developers/6U4A5irWang/dEsqi0dyPkkJ
+
   **Android API Document**: http://developer.android.com/reference/android/Manifest.permission.html#READ_LOGS
 
  `Allows an application to read the low-level system log files.`
