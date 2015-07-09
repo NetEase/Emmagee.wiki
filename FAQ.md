@@ -5,3 +5,11 @@
 
   Click the stop button,and get the position in an alert
 1. __Root Toast__ will continously show when monitoring Heap in some phones, because Heap collecting needs root permission and the toast response to 'su' command, we are trying to resolve this situation.
+
+1. READ_LOGS permission is not granted to 3rd party applications from Jelly Bean.
+
+  **Discussion in google code**: https://groups.google.com/forum/#!msg/android-developers/6U4A5irWang/dEsqi0dyPkkJ
+  **Android API Document**: http://developer.android.com/reference/android/Manifest.permission.html#READ_LOGS
+
+ `Allows an application to read the low-level system log files.`
+ `Not for use by third-party applications, because Log entries can contain the user's private information.`
