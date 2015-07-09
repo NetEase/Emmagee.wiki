@@ -6,7 +6,7 @@
   Click the stop button,and get the position in an alert
 1. __Root Toast__ will continously show when monitoring Heap in some phones, because Heap collecting needs root permission and the toast response to 'su' command, we are trying to resolve this situation.
 
-1. READ_LOGS permission is not granted to 3rd party applications from Jelly Bean.
+1. From Jelly Bean, Emmagee can not get launched time, because READ_LOGS permission is not granted to 3rd party applications from Jelly Bean, see documents below:
 
   **Discussion in google code**: https://groups.google.com/forum/#!msg/android-developers/6U4A5irWang/dEsqi0dyPkkJ
 
