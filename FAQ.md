@@ -14,3 +14,5 @@
 
  `Allows an application to read the low-level system log files.`
  `Not for use by third-party applications, because Log entries can contain the user's private information.`
+
+1. When run Emmagee above Android 5.0.1, you will get wrong value of TopActivity, see here to get infomation: [#49](https://github.com/NetEase/Emmagee/issues/49)
