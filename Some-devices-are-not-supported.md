@@ -11,7 +11,7 @@ The following unsupported devices means some performance data will show "null" o
 </tr>
 <tr>
 <td>Current</td>  
-<td>Samgsung Galaxy Nexus、HuaWei Honor</td>
+<td>Samgsung Galaxy Nexus、HuaWei Honor 4C</td>
 <td>These devices do not include the electric current values in battery drivers</td>
 </tr>
 <tr>
