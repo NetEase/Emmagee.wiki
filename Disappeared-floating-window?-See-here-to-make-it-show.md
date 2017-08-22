@@ -25,3 +25,14 @@ Here we summarize solutions to some specific devices, you can follow the steps b
 <img src="https://github.com/andrewleo/pictures/blob/master/Emmagee/mi3-3.png" width="180px" />
 &nbsp;
 <img src="https://github.com/andrewleo/pictures/blob/master/Emmagee/mi3-4.png" width="180px" />
+
+## 360
+* Enter the _360安全卫士_ App
+* Click _软件管理_ and you can find _权限管理_
+* Then choose _Emmagee_, and make _允许显示悬浮窗_ checked
+<br>
+<img src="https://github.com/andrewleo/pictures/blob/master/Emmagee/360-1.jpg" width="180px" />
+&nbsp;
+<img src="https://github.com/andrewleo/pictures/blob/master/Emmagee/360-2.jpg" width="180px" />
+&nbsp;
+<img src="https://github.com/andrewleo/pictures/blob/master/Emmagee/360-3.jpg" width="180px" />
