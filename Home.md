@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 Emmagee is a practical, handy performance test tool for specified Android App, which can monitor CPU, memory, network traffic and battery status.
 
 * [FAQ](https://github.com/NetEase/Emmagee/wiki/FAQ)
